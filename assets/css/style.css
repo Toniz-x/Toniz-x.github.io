@@ -140,7 +140,7 @@ body:after{
 }
 
 main{
-	max-width: 75em;
+	max-width: 80em;
 	margin: 0 auto;
 	padding: 0 1em;
 }
@@ -172,6 +172,8 @@ header{
 			color: var(--color-text);
 			margin: 0;
 			overflow: hidden;
+			text-decoration: none;
+			font-weight: 500;
 		}
 	}
 	div:last-child{
@@ -348,6 +350,10 @@ nav a:hover, footer a:hover, .contact-cta a:hover{
 	}
 }
 
+#presentation{
+	text-align: justify;
+}
+
 details summary {
 	display: inline-flex;
 	align-items: baseline;
@@ -375,7 +381,7 @@ details[open] summary::before {
 .text-image{
 	display: grid;
 	grid-template-columns: 1fr 1fr;
-	gap: var(--gap-s);
+	gap: var(--gap-xl);
 	text-align: justify;
 	margin-bottom: var(--margin-xl);
 	img{
@@ -395,6 +401,8 @@ details[open] summary::before {
 		box-shadow: 5px 5px 0 var(--color-text);
 		color: inherit;
 		padding: var(--padding-m);
+		text-decoration: none;
+		font-weight: 500;
 		&:active{
 			box-shadow: none;
 		}
