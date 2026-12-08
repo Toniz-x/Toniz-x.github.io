@@ -272,7 +272,6 @@ hr{
 p{
 	font-size: var(--font-size-m);
 	margin: 0 0 var(--margin-s) 0;
-	hyphens: auto;
 }
 
 a{
