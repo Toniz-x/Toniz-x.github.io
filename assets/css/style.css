@@ -447,7 +447,7 @@ details[open] summary::before {
 
 .credits{
 	display: flex;
-	justify-content: center;
+	gap: var(--gap-xs);
 	flex-direction: column;
 	a,p{
 		font-size: var(--font-size-xs);
