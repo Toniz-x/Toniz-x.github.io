@@ -38,7 +38,7 @@ html {
 }
 
 [id]{
-	scroll-margin-top: 2em;
+	/* scroll-margin-top: 2em; */
 }
 
 body {
@@ -102,6 +102,9 @@ body {
 	--transition-xs: 0.1s ease;
 	
 	--theme-logo: var(--color-text);
+	
+	--header-top: 1em;
+	--nav-total-height: calc(1lh + (2 * var(--padding-s)) + 7px);
 }
 
 :root[data-theme="dark"] {
@@ -112,6 +115,10 @@ body {
 	--accent: #af5f08;
 	
 	--theme-logo: var(--color-text);
+}
+
+html{
+	scroll-padding-top: calc(var(--header-top) + var(--nav-total-height) + clamp(2em, 7dvh, 5.5em));
 }
 
 .debug{
@@ -150,7 +157,7 @@ button{
 }
 
 header{
-	top: 1em;
+	top: var(--header-top);
     grid-template-columns: 1fr auto 1fr;
 	
 	div:first-child{
@@ -272,6 +279,7 @@ hr{
 p{
 	font-size: var(--font-size-m);
 	margin: 0 0 var(--margin-s) 0;
+	line-height: 1.4;
 }
 
 a{
@@ -386,6 +394,10 @@ details[open] summary::before {
 	margin-bottom: var(--margin-xl);
 	img{
 		height: 100%;
+		object-fit: cover;
+	}
+	.contain{
+		object-fit: contain;
 	}
 	section{
 		display: flex;
@@ -421,6 +433,7 @@ details[open] summary::before {
 	height: 100%;
 	scrollbar-width: none;
 	box-shadow: 10px 10px 0 var(--color-primary);
+	background: black;
 }
 
 .carouselTrack{
