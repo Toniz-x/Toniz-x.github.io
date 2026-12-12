@@ -14,13 +14,24 @@
 			<div>
 				<!-- <a href="#accueil"><img src="images/profile-picture.png"></a> -->
 			</div>
-			<nav class="">
-				<a href="#accueil">Accueil</a>
-				<a href="#presentation">Présentation</a>
-				<a href="#portfolio">Portfolio</a>
-				<a href="#contact">Contact</a>
+			<nav>
+				<div class="desktopOnly">
+					<a href="#accueil">Accueil</a>
+					<a href="#presentation">Présentation</a>
+					<a href="#portfolio">Portfolio</a>
+					<a href="#contact">Contact</a>
+				</div>
+				<div class="mobileOnly">
+					<button popovertarget="navbar">Menu</button>
+					<div popover="" id="navbar">
+						<a href="#accueil">Accueil</a>
+						<a href="#presentation">Présentation</a>
+						<a href="#portfolio">Portfolio</a>
+						<a href="#contact">Contact</a>
+					</div>
+				</div>
 			</nav>
-			<div>
+			<div class="theme">
 				<svg class="buttonTheme" xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="0 -960 960 960" width="100%"><path d="M555.08-359.69q60.3 35.92 128.84 56.69-38.08 44.08-91.07 68.54Q539.85-210 481-210q-112.77 0-191.38-78.62Q211-367.23 211-480q0-58.85 24.46-111.85 24.46-52.99 68.54-91.07 20.77 68.54 56.69 128.84 35.92 60.31 85 109.39t109.39 85Zm177.15-20.69q-15-3.85-29.69-8.5-14.69-4.66-29.08-10.35 8.39-19.15 12.46-39.39Q690-458.85 690-480q0-87.23-61.38-148.62Q567.23-690 480-690q-21.15 0-41.38 3.88-20.24 3.89-39.39 12.27-5.69-14.38-9.85-28.38-4.15-14-8-29Q405-740.61 430-745.31q25-4.69 51-4.69 112.77 0 191.38 78.62Q751-592.77 751-480q0 26-4.69 51-4.7 25-14.08 48.62ZM450-834.61v-107.7h60v107.7h-60Zm0 816.92v-107.7h60v107.7h-60Zm302.23-691.77-42.77-42.77L784.85-827l42.76 42.15-75.38 75.39ZM175.15-133l-42.76-42.15 75.38-75.39 42.77 42.77L175.15-133Zm659.46-317v-60h107.7v60h-107.7Zm-816.92 0v-60h107.7v60H17.69Zm767.16 317.61-75.39-75.38 42.77-42.77L827-175.15l-42.15 42.76ZM207.77-709.46 133-784.85l42.15-42.76 75.39 75.38-42.77 42.77Z"/></svg>
 			</div>
 		</header>
@@ -76,7 +87,9 @@
 						<section class="carousel">
 							<div class="carouselWrapper">
 								<div class="carouselTrack">
-									<img>
+									<img src="images/creations-ecrites/pale-copie.png" alt="Illustration d'une feuille beige froissée" loading="lazy">
+									<!--<img src="images/creations-ecrites/face-joconde.png" alt="Photo des yeux de la Joconde" loading="lazy">-->
+									<img src="images/creations-ecrites/soudain.png" alt="Photo d'une maison soudanaise en ruines avec filtre sépia" loading="lazy">
 								</div>
 							</div>
 							<div class="carouselDots">
@@ -119,7 +132,7 @@
 					<h4>Adaptation de <i>Les Loups-garous de Thiercelieux</i> (2022)</h4>
 					<div class="text-image">
 						<section>
-							<p>Lorsque j'étais au collège, je me suis mis en tête de retranscrire le jeu de société <i>Les Loups-garous de Thiercelieux</i> en mode de jeu <i>Minecraft</i>. Cette idée s'est peu à peu développée 
+							<p>Lorsque j'étais au collège, je me suis mis en tête de retranscrire le jeu de société <i>Les Loups-garous de Thiercelieux</i> (2001) en mode de jeu <i>Minecraft</i>. Cette idée s'est peu à peu développée 
 							pour ne pas simplement être le même jeu à travers <i>Minecraft</i> mais bien une véritable adaptation. Dans cette version, les actions du jeu de société ne sont pas simplement décrites mais prennent 
 							vie. Par exemple, les loups-garous ne vont pas se contenter de désigner la personne qu'ils souhaitent éliminer mais vont lui rendre visite chez elle, en groupe, pour l'attaquer. En plus de rendre le tout plus 
 							immersif, cette modification permet à la personne attaquée de se défendre à l'aide des ressources collectées pendant la journée. En effet, dans cette adaptation, les joueurs sont libres de leurs actions 
@@ -139,8 +152,11 @@
 						<section class="carousel">
 							<div class="carouselWrapper">
 								<div class="carouselTrack">
-									<img src="images/creations-videoludiques/lgxmc-logo.jpg" alt="Logo du jeu de société Les Loups-Garous de Thiercelieux" loading="lazy">
-									<img>
+									<!--<img src="images/creations-videoludiques/lgxmc-logo.jpg" alt="Logo du jeu de société Les Loups-Garous de Thiercelieux" loading="lazy">-->
+									<img src="images/creations-videoludiques/lgxmc-nuit-loup.png" alt="Captures d'écran d'une séquence de jeu, la nuit" class="contain" loading="lazy">
+									<img src="images/creations-videoludiques/lgxmc-cave-vote.png" alt="Captures d'écran d'une séquence de jeu, le jour" class="contain" loading="lazy">
+									<img src="images/creations-videoludiques/lgxmc-village-maison.png" alt="Captures d'écran du village et de l'intérieur d'une maison" class="contain" loading="lazy">
+									<img src="images/creations-videoludiques/lgxmc-village-mort.png" alt="Captures d'écran du village et du cimetière" class="contain" loading="lazy">								
 								</div>
 							</div>
 							<div class="carouselDots">
@@ -172,7 +188,7 @@
 							<div class="carouselWrapper">
 								<div class="carouselTrack">
 									<img src="images/creations-videoludiques/archibald-bg.png" alt="Fond d'écran du prototype du jeu de plateforme montrant un paysage mystérieux et désertique" loading="lazy">
-									<img src="images/creations-videoludiques/archibald-screenshot.png" alt="Capture d'écran d'une partie d'un niveau du prototype du jeu de plateforme" loading="lazy">
+									<img src="images/creations-videoludiques/archibald-screenshot.png" alt="Capture d'écran d'une partie d'un niveau du prototype du jeu de plateforme" class="contain" loading="lazy">
 									<img src="images/creations-videoludiques/archibald-game-feel.png" alt="Capture d'écran de variables influençant le game feel du prototype" loading="lazy">
 									<img src="images/creations-videoludiques/archibald-jump-test.png" alt="Capture d'écran d'un test de physique de saut" loading="lazy">
 								</div>
@@ -465,8 +481,8 @@
 							<div class="carouselWrapper">
 								<div class="carouselTrack">
 									<img src="images/analyse-oeuvres/sylvia-plath.jpg" alt="Photo de Sylvia Plath" loading="lazy">
-									<img src="images/analyse-oeuvres/alfheiour-erla.jpg" alt="Photo de la chanteuse Álfheiður Erla Guðmundsdóttir" loading="lazy">
-									<img src="images/analyse-oeuvres/kunal-lahiry.jpg" alt="Photo du pianiste Kunal Lahiry" loading="lazy">
+									<!--<img src="images/analyse-oeuvres/alfheiour-erla.jpg" alt="Photo de la chanteuse Álfheiður Erla Guðmundsdóttir" loading="lazy">
+									<img src="images/analyse-oeuvres/kunal-lahiry.jpg" alt="Photo du pianiste Kunal Lahiry" loading="lazy">-->
 								</div>
 							</div>
 							<div class="carouselDots">
@@ -596,7 +612,8 @@
 			<div id="contact">
 				<h2>Contact</h2>
 				<div class="contact-cta">
-					<a href="mailto:tonizian@outlook.fr" class="primary">Envoyer un mail</a>
+					<a href="mailto:tonizian@outlook.fr" class="primary mail">Envoyer un mail</a>
+					<a href="https://fr.linkedin.com/in/toni-zian-alabdeen-492b34267" class="secondary linkedin" target="blank">LinkedIn</a>
 				</div>
 			</div>
 			
@@ -616,5 +633,6 @@
 		
 		<script src="assets/js/theme.js"></script>
 		<script src="assets/js/carousel.js" defer></script>
+		<script src="assets/js/popover.js" defer></script>
 	</body>
 </html>
