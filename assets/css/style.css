@@ -184,46 +184,6 @@ header{
 				font-weight: 500;
 			}
 		}
-		.mobileOnly{
-			display: none;
-			position: fixed;
-			left: var(--padding-s);
-			top: var(--padding-s);
-			button{
-				anchor-name: --header;
-				font-size: var(--font-size-m);
-				background: var(--color-primary);
-				padding: var(--padding-s);
-				border: 1px solid black;
-				box-shadow: var(--box-shadow-m);
-			}
-			#navbar{
-				position: fixed;
-				inset: auto;
-				margin: 0;
-				position-anchor: --header;
-				top: anchor(bottom);
-				left: anchor(left);
-				width: max-content;
-				max-width: calc(100vw - 2 * var(--padding-s));
-				border: 1px solid black;
-				/* transform-origin: top; */
-				background: var(--color-secondary);
-				box-shadow: var(--box-shadow-m);
-				transform: translateY(-1px);
-				a{
-					color: var(--color-text);
-					font-size: var(--font-size-m);
-					text-decoration: none;
-					margin: 0;
-				}
-			}
-			#navbar:popover-open {
-				display: grid;
-				gap: var(--gap-l);
-				padding: var(--gap-m);
-			}
-		}
 	}
 	.theme{
 		width: calc(var(--font-size-m) + 2 * var(--padding-s));
@@ -242,6 +202,50 @@ header{
 			fill: var(--color-primary);
 		}
 	}
+}
+
+header nav .mobileOnly{
+	display: none;
+	position: fixed;
+	left: var(--padding-s);
+	top: var(--padding-s);	
+}
+
+header nav .mobileOnly button{
+	anchor-name: --header;
+	font-size: var(--font-size-m);
+	background: var(--color-primary);
+	padding: var(--padding-s);
+	border: 1px solid black;
+	box-shadow: var(--box-shadow-m);	
+}
+
+header nav .mobileOnly #navbar{
+	/* position: fixed; */
+	inset: auto;
+	margin: 0;
+	position-anchor: --header;
+	top: anchor(bottom);
+	left: anchor(left);
+	width: max-content;
+	max-width: calc(100vw - 2 * var(--padding-s));
+	border: 1px solid black;
+	background: var(--color-secondary);
+	box-shadow: var(--box-shadow-m);
+	transform: translateY(-1px);	
+}
+
+header nav .mobileOnly #navbar:popover-open{
+	display: grid;
+	gap: var(--gap-l);
+	padding: var(--gap-m);
+}
+
+header nav .mobileOnly #navbar a, header nav .mobileOnly #navbar a:link, header nav .mobileOnly #navbar a:visited, header nav .mobileOnly #navbar a:hover, header nav .mobileOnly #navbar a:active{
+	color: var(--color-text);
+	font-size: var(--font-size-m);
+	text-decoration: none;
+	margin: 0;
 }
 
 header, footer{
