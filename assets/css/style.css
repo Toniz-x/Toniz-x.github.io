@@ -194,24 +194,23 @@ header{
 				font-size: var(--font-size-m);
 				background: var(--color-primary);
 				padding: var(--padding-s);
-				gap: var(--gap-m);
-				grid-column: 2;
 				border: 1px solid black;
 				box-shadow: var(--box-shadow-m);
 			}
 			#navbar{
 				position: fixed;
 				inset: auto;
-				top: auto;
-				left: auto;
+				margin: 0;
 				position-anchor: --header;
 				top: anchor(bottom);
 				left: anchor(left);
-				transform-origin: top;
+				width: max-content;
+				max-width: calc(100vw - 2 * var(--padding-s));
 				border: 1px solid black;
-				transform: translateY(-1px);
+				/* transform-origin: top; */
 				background: var(--color-secondary);
 				box-shadow: var(--box-shadow-m);
+				transform: translateY(-1px);
 				a{
 					color: var(--color-text);
 					font-size: var(--font-size-m);
