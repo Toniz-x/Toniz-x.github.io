@@ -217,7 +217,8 @@ header nav .mobileOnly button{
 	background: var(--color-primary);
 	padding: var(--padding-s);
 	border: 1px solid black;
-	box-shadow: var(--box-shadow-m);	
+	box-shadow: var(--box-shadow-m);
+	color: var(--color-text);
 }
 
 header nav .mobileOnly #navbar{
